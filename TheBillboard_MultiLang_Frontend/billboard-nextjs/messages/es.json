@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "browse": "Explorar vallas",
+    "login": "Iniciar sesión",
+    "register": "Registrarse"
+  },
+  "home": {
+    "title": "Reserva tu valla publicitaria en minutos",
+    "subtitle": "Plataforma inteligente para reservar publicidad exterior con métricas y pago instantáneo",
+    "ctaBrowse": "Explorar vallas",
+    "ctaRegister": "Registrarse como empresa",
+    "howTitle": "Cómo funciona",
+    "step1Title": "1) Elige una valla",
+    "step1Desc": "Filtra por ciudad, precio e información de tráfico.",
+    "step2Title": "2) Sube tu diseño",
+    "step2Desc": "Sube el arte del anuncio y prévisualízalo.",
+    "step3Title": "3) Paga y lanza",
+    "step3Desc": "Pago seguro y factura al instante."
+  },
+  "billboards": {
+    "title": "Explorar vallas",
+    "filterCity": "Ciudad",
+    "filterMaxPrice": "Precio máximo por día",
+    "clear": "Limpiar filtros",
+    "empty": "No hay resultados para tus filtros.",
+    "perDay": "/ día",
+    "impressions": "Impresiones diarias"
+  },
+  "details": {
+    "bookNow": "Reservar ahora",
+    "price": "Precio",
+    "location": "Ubicación"
+  },
+  "auth": {
+    "loginTitle": "Iniciar sesión",
+    "registerTitle": "Crear cuenta",
+    "name": "Nombre",
+    "email": "Correo",
+    "password": "Contraseña",
+    "role": "Rol",
+    "advertiser": "Anunciante",
+    "owner": "Propietario",
+    "submitLogin": "Entrar",
+    "submitRegister": "Registrar"
+  }
+}

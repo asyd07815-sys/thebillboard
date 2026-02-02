@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "browse": "Voir les panneaux",
+    "login": "Connexion",
+    "register": "Inscription"
+  },
+  "home": {
+    "title": "Réservez votre panneau en quelques minutes",
+    "subtitle": "Plateforme intelligente pour réserver l’affichage avec insights et paiement instantané",
+    "ctaBrowse": "Voir les panneaux",
+    "ctaRegister": "S’inscrire en tant qu’entreprise",
+    "howTitle": "Comment ça marche",
+    "step1Title": "1) Choisissez un panneau",
+    "step1Desc": "Filtrez par ville, prix et trafic.",
+    "step2Title": "2) Téléversez votre création",
+    "step2Desc": "Téléversez le visuel et prévisualisez.",
+    "step3Title": "3) Payez et lancez",
+    "step3Desc": "Paiement sécurisé et facture instantanée."
+  },
+  "billboards": {
+    "title": "Explorer les panneaux",
+    "filterCity": "Ville",
+    "filterMaxPrice": "Prix max / jour",
+    "clear": "Effacer les filtres",
+    "empty": "Aucun résultat ne correspond aux filtres.",
+    "perDay": "/ jour",
+    "impressions": "Impressions quotidiennes"
+  },
+  "details": {
+    "bookNow": "Réserver",
+    "price": "Prix",
+    "location": "Emplacement"
+  },
+  "auth": {
+    "loginTitle": "Connexion",
+    "registerTitle": "Créer un compte",
+    "name": "Nom",
+    "email": "Email",
+    "password": "Mot de passe",
+    "role": "Rôle",
+    "advertiser": "Annonceur",
+    "owner": "Propriétaire",
+    "submitLogin": "Connexion",
+    "submitRegister": "S’inscrire"
+  }
+}

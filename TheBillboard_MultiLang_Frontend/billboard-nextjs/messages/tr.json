@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "browse": "Panoları keşfet",
+    "login": "Giriş",
+    "register": "Kayıt"
+  },
+  "home": {
+    "title": "Reklam panonu dakikalar içinde rezerve et",
+    "subtitle": "Açık hava reklam rezervasyonu için akıllı platform: içgörüler + anında ödeme",
+    "ctaBrowse": "Panoları keşfet",
+    "ctaRegister": "Şirket olarak kaydol",
+    "howTitle": "Nasıl çalışır",
+    "step1Title": "1) Pano seç",
+    "step1Desc": "Şehir, fiyat ve trafik verisine göre filtrele.",
+    "step2Title": "2) Tasarımını yükle",
+    "step2Desc": "Reklam görselini yükle ve önizle.",
+    "step3Title": "3) Öde ve başlat",
+    "step3Desc": "Güvenli ödeme ve anında fatura."
+  },
+  "billboards": {
+    "title": "Panoları keşfet",
+    "filterCity": "Şehir",
+    "filterMaxPrice": "Günlük maksimum fiyat",
+    "clear": "Filtreleri temizle",
+    "empty": "Filtrelere uyan sonuç yok.",
+    "perDay": "/ gün",
+    "impressions": "Günlük gösterim"
+  },
+  "details": {
+    "bookNow": "Şimdi rezerve et",
+    "price": "Fiyat",
+    "location": "Konum"
+  },
+  "auth": {
+    "loginTitle": "Giriş",
+    "registerTitle": "Hesap oluştur",
+    "name": "İsim",
+    "email": "E-posta",
+    "password": "Şifre",
+    "role": "Rol",
+    "advertiser": "Reklamveren",
+    "owner": "Pano sahibi",
+    "submitLogin": "Giriş",
+    "submitRegister": "Kayıt"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "browse": "Billboards ansehen",
+    "login": "Login",
+    "register": "Registrieren"
+  },
+  "home": {
+    "title": "Buche dein Billboard in Top-Lagen in Minuten",
+    "subtitle": "Smarte Plattform für Außenwerbung mit Insights und sofortiger Zahlung",
+    "ctaBrowse": "Billboards ansehen",
+    "ctaRegister": "Als Unternehmen registrieren",
+    "howTitle": "So funktioniert’s",
+    "step1Title": "1) Billboard wählen",
+    "step1Desc": "Nach Stadt, Preis und Traffic filtern.",
+    "step2Title": "2) Design hochladen",
+    "step2Desc": "Werbemittel hochladen und Vorschau ansehen.",
+    "step3Title": "3) Bezahlen & starten",
+    "step3Desc": "Sichere Zahlung und sofortige Rechnung."
+  },
+  "billboards": {
+    "title": "Billboards entdecken",
+    "filterCity": "Stadt",
+    "filterMaxPrice": "Max. Preis pro Tag",
+    "clear": "Filter zurücksetzen",
+    "empty": "Keine Ergebnisse für deine Filter.",
+    "perDay": "/ Tag",
+    "impressions": "Tägliche Impressionen"
+  },
+  "details": {
+    "bookNow": "Jetzt buchen",
+    "price": "Preis",
+    "location": "Standort"
+  },
+  "auth": {
+    "loginTitle": "Login",
+    "registerTitle": "Konto erstellen",
+    "name": "Name",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "role": "Rolle",
+    "advertiser": "Werbetreibender",
+    "owner": "Billboard-Besitzer",
+    "submitLogin": "Login",
+    "submitRegister": "Registrieren"
+  }
+}

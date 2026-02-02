@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "browse": "Browse Billboards",
+    "login": "Login",
+    "register": "Register"
+  },
+  "home": {
+    "title": "Book your billboard in top locations in minutes",
+    "subtitle": "A smart platform for outdoor ad booking with performance insights and instant payment",
+    "ctaBrowse": "Browse Billboards",
+    "ctaRegister": "Register as a Business",
+    "howTitle": "How it works",
+    "step1Title": "1) Choose a billboard",
+    "step1Desc": "Filter by city, price, and traffic insights.",
+    "step2Title": "2) Upload your design",
+    "step2Desc": "Upload your ad artwork and preview it.",
+    "step3Title": "3) Pay and launch",
+    "step3Desc": "Secure payment and instant invoice."
+  },
+  "billboards": {
+    "title": "Explore Billboards",
+    "filterCity": "City",
+    "filterMaxPrice": "Max price per day",
+    "clear": "Clear filters",
+    "empty": "No results match your filters.",
+    "perDay": "/ day",
+    "impressions": "Daily impressions"
+  },
+  "details": {
+    "bookNow": "Book now",
+    "price": "Price",
+    "location": "Location"
+  },
+  "auth": {
+    "loginTitle": "Login",
+    "registerTitle": "Create account",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "role": "Role",
+    "advertiser": "Advertiser",
+    "owner": "Billboard Owner",
+    "submitLogin": "Login",
+    "submitRegister": "Register"
+  }
+}
